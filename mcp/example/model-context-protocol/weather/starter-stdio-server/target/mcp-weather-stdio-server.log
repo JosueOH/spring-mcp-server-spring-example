@@ -1,0 +1,40 @@
+2025-08-26T14:49:33.235-06:00  INFO 37184 --- [example] [main] com.es.mcp.example.ExampleApplication    : Starting ExampleApplication using Java 21.0.7 with PID 37184 (C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example\target\classes started by JosueCristianOlguinH in C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example)
+2025-08-26T14:49:33.236-06:00  INFO 37184 --- [example] [main] com.es.mcp.example.ExampleApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-26T14:49:33.870-06:00  INFO 37184 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-26T14:49:33.871-06:00  INFO 37184 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-26T14:49:33.871-06:00  INFO 37184 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-26T14:49:33.871-06:00  INFO 37184 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-26T14:49:33.871-06:00  INFO 37184 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-26T14:49:33.986-06:00  INFO 37184 --- [example] [main] com.es.mcp.example.ExampleApplication    : Started ExampleApplication in 1.091 seconds (process running for 2.357)
+2025-08-26T14:50:31.711-06:00  INFO 56640 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : Starting ExampleApplicationTests using Java 21.0.7 with PID 56640 (started by JosueCristianOlguinH in C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example)
+2025-08-26T14:50:31.712-06:00  INFO 56640 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-26T14:50:32.381-06:00  INFO 56640 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-26T14:50:32.382-06:00  INFO 56640 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-26T14:50:32.382-06:00  INFO 56640 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-26T14:50:32.382-06:00  INFO 56640 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-26T14:50:32.383-06:00  INFO 56640 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-26T14:50:32.516-06:00  INFO 56640 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : Started ExampleApplicationTests in 1.036 seconds (process running for 1.967)
+2025-08-26T15:03:16.376-06:00  INFO 60000 --- [example] [main] com.es.mcp.example.ExampleApplication    : Starting ExampleApplication using Java 21.0.7 with PID 60000 (C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example\target\classes started by JosueCristianOlguinH in C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example)
+2025-08-26T15:03:16.377-06:00  INFO 60000 --- [example] [main] com.es.mcp.example.ExampleApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-26T15:03:17.025-06:00  INFO 60000 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-26T15:03:17.026-06:00  INFO 60000 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-26T15:03:17.027-06:00  INFO 60000 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-26T15:03:17.027-06:00  INFO 60000 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-26T15:03:17.027-06:00  INFO 60000 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-26T15:03:17.142-06:00  INFO 60000 --- [example] [main] com.es.mcp.example.ExampleApplication    : Started ExampleApplication in 1.048 seconds (process running for 1.42)
+2025-08-26T15:07:29.957-06:00  INFO 19824 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : Starting ExampleApplicationTests using Java 21.0.7 with PID 19824 (started by JosueCristianOlguinH in C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example)
+2025-08-26T15:07:29.958-06:00  INFO 19824 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-08-26T15:07:30.538-06:00  INFO 19824 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-26T15:07:30.539-06:00  INFO 19824 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-26T15:07:30.540-06:00  INFO 19824 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-26T15:07:30.541-06:00  INFO 19824 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-26T15:07:30.541-06:00  INFO 19824 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-26T15:07:30.668-06:00  INFO 19824 --- [example] [main] c.e.mcp.example.ExampleApplicationTests  : Started ExampleApplicationTests in 0.967 seconds (process running for 1.72)
+2025-08-26T15:08:35.269-06:00  INFO 37460 --- [example] [main] com.es.mcp.example.ExampleApplication    : Starting ExampleApplication using Java 21.0.7 with PID 37460 (C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example\target\classes started by JosueCristianOlguinH in C:\Users\JosueCristianOlguinH\Documents\eufoniasoftware\mcp\example)
+2025-08-26T15:08:35.270-06:00  INFO 37460 --- [example] [main] com.es.mcp.example.ExampleApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-26T15:08:35.898-06:00  INFO 37460 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-26T15:08:35.899-06:00  INFO 37460 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-26T15:08:35.899-06:00  INFO 37460 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-26T15:08:35.899-06:00  INFO 37460 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-26T15:08:35.900-06:00  INFO 37460 --- [example] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-26T15:08:36.031-06:00  INFO 37460 --- [example] [main] com.es.mcp.example.ExampleApplication    : Started ExampleApplication in 1.067 seconds (process running for 1.457)
